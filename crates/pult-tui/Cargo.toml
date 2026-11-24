@@ -1,6 +1,6 @@
 [package]
 name = "pult-tui"
-version = "0.1.0-dev.254+20261121.3772236"
+version = "0.1.0-dev.255+20261121.11b7766"
 edition = "2021"
 license = "GPL-3.0-or-later"
 description = "Terminal user interface for Pult using Ratatui and Crossterm"
