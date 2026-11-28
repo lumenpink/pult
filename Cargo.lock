@@ -878,7 +878,7 @@ dependencies = [
 
 [[package]]
 name = "pult-core"
-version = "0.1.0-dev.253+20261120.5b1ea75"
+version = "0.1.0-dev.255+20261121.11b7766"
 dependencies = [
  "quote",
  "reqwest",
@@ -900,7 +900,7 @@ dependencies = [
 
 [[package]]
 name = "pult-tui"
-version = "0.1.0-dev.253+20261120.5b1ea75"
+version = "0.1.0-dev.255+20261121.11b7766"
 dependencies = [
  "clap",
  "crossterm",
